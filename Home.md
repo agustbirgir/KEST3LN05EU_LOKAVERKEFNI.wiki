@@ -34,9 +34,7 @@
 ![passwdEtc](https://user-images.githubusercontent.com/54802234/206399572-6b594489-a6cf-4f9f-981b-b91ac42ff5c5.png)
 
 
-## 7. Due to data loss the company policy requires taking backups weekly, as system engineer
-you are required to schedule backups of home directories to run weekly at midnight each
-Friday.
+## 7. Due to data loss the company policy requires taking backups weekly,
 
 
 ### conf file from crontab
@@ -44,9 +42,17 @@ Friday.
 
 ![crontab](https://user-images.githubusercontent.com/54802234/206400264-1dde450f-348c-45b7-87ae-5bf0e9091fa5.png)
 
+## 8. Install and configure NTP on the server and clients
 
-## 9. install and configure syslog server on server1, server1 should get logs from both the clients
-for proactive management and monitoring.
+### ntp status
+
+![ntpstat](https://user-images.githubusercontent.com/54802234/206407484-b831921c-d08e-4742-a1d6-cf5fa44a3e3c.png)
+
+### conf file(hef pool með Eu svo eg er nær ntp servers)
+
+![ntpconf](https://user-images.githubusercontent.com/54802234/206407908-01196619-9b50-49e3-b897-b3a8e51fd8eb.png)
+
+## 9. install and configure syslog server on server1, server1 should get logs from both the clients.
 
 ### server syslog 
 
